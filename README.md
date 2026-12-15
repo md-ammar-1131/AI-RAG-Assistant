@@ -397,10 +397,6 @@ python scripts/benchmark.py \
 - Implement streaming responses using Server-Sent Events (SSE).
 - Integrate RAGAS for retrieval and generation evaluation.
 
-## Interview Preparation
-
-- [Interview Questions and Answers](docs/INTERVIEW_QA.md)
-- [Resume Project Highlights](docs/RESUME_BULLETS.md)
 
 ## Author
 
